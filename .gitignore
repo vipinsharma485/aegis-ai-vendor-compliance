@@ -22,3 +22,33 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# =========================
+# Python / Agentic AI Layer
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =========================
+# Infrastructure / IDE
+# =========================
+.idea/
+.vscode/
+*.swp
+*.log
+.DS_Store
+
+# =========================
+# Secrets (CRITICAL)
+# =========================
+# Never commit OpenAI API keys or DB passwords
+secrets/
+*.pem
+*.key
